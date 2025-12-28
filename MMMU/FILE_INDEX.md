@@ -1,0 +1,67 @@
+# 文件索引：MMMU
+
+本文件由 `tools/generate_file_indexes.py` 自动生成/更新。
+
+## 文件
+
+- [Accounting_commonsense.json](./Accounting_commonsense.json)：数据/配置（JSON）
+- [Agriculture_commonsense.json](./Agriculture_commonsense.json)：数据/配置（JSON）
+- [Architecture_and_Engineering_commonsense.json](./Architecture_and_Engineering_commonsense.json)：数据/配置（JSON）
+- [Art_commonsense.json](./Art_commonsense.json)：数据/配置（JSON）
+- [Art_Theory_commonsense.json](./Art_Theory_commonsense.json)：数据/配置（JSON）
+- [Basic_Medical_Science_commonsense.json](./Basic_Medical_Science_commonsense.json)：数据/配置（JSON）
+- [Biology_commonsense.json](./Biology_commonsense.json)：数据/配置（JSON）
+- [Chemistry_commonsense.json](./Chemistry_commonsense.json)：数据/配置（JSON）
+- [Clinical_Medicine_commonsense.json](./Clinical_Medicine_commonsense.json)：数据/配置（JSON）
+- [Computer_Science_commonsense.json](./Computer_Science_commonsense.json)：数据/配置（JSON）
+- [Design_commonsense.json](./Design_commonsense.json)：数据/配置（JSON）
+- [Diagnostics_and_Laboratory_Medicine_commonsense.json](./Diagnostics_and_Laboratory_Medicine_commonsense.json)：数据/配置（JSON）
+- [Economics_commonsense.json](./Economics_commonsense.json)：数据/配置（JSON）
+- [Electronics_commonsense.json](./Electronics_commonsense.json)：数据/配置（JSON）
+- [Energy_and_Power_commonsense.json](./Energy_and_Power_commonsense.json)：数据/配置（JSON）
+- [Finance_commonsense.json](./Finance_commonsense.json)：数据/配置（JSON）
+- [Geography_commonsense.json](./Geography_commonsense.json)：数据/配置（JSON）
+- [History_commonsense.json](./History_commonsense.json)：数据/配置（JSON）
+- [Literature_commonsense.json](./Literature_commonsense.json)：数据/配置（JSON）
+- [Manage_commonsense.json](./Manage_commonsense.json)：数据/配置（JSON）
+- [Marketing_commonsense.json](./Marketing_commonsense.json)：数据/配置（JSON）
+- [Materials_commonsense.json](./Materials_commonsense.json)：数据/配置（JSON）
+- [Math_commonsense.json](./Math_commonsense.json)：数据/配置（JSON）
+- [Mechanical_Engineering_commonsense.json](./Mechanical_Engineering_commonsense.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Accounting.json](./MMMU_qwen2_vl_zero_shot_results_Accounting.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Agriculture.json](./MMMU_qwen2_vl_zero_shot_results_Agriculture.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Architecture_and_Engineering.json](./MMMU_qwen2_vl_zero_shot_results_Architecture_and_Engineering.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Art.json](./MMMU_qwen2_vl_zero_shot_results_Art.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Art_Theory.json](./MMMU_qwen2_vl_zero_shot_results_Art_Theory.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Basic_Medical_Science.json](./MMMU_qwen2_vl_zero_shot_results_Basic_Medical_Science.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Biology.json](./MMMU_qwen2_vl_zero_shot_results_Biology.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Chemistry.json](./MMMU_qwen2_vl_zero_shot_results_Chemistry.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Clinical_Medicine.json](./MMMU_qwen2_vl_zero_shot_results_Clinical_Medicine.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Computer_Science.json](./MMMU_qwen2_vl_zero_shot_results_Computer_Science.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Design.json](./MMMU_qwen2_vl_zero_shot_results_Design.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Diagnostics_and_Laboratory_Medicine.json](./MMMU_qwen2_vl_zero_shot_results_Diagnostics_and_Laboratory_Medicine.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Economics.json](./MMMU_qwen2_vl_zero_shot_results_Economics.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Electronics.json](./MMMU_qwen2_vl_zero_shot_results_Electronics.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Energy_and_Power.json](./MMMU_qwen2_vl_zero_shot_results_Energy_and_Power.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Finance.json](./MMMU_qwen2_vl_zero_shot_results_Finance.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Geography.json](./MMMU_qwen2_vl_zero_shot_results_Geography.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_History.json](./MMMU_qwen2_vl_zero_shot_results_History.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Literature.json](./MMMU_qwen2_vl_zero_shot_results_Literature.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Manage.json](./MMMU_qwen2_vl_zero_shot_results_Manage.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Marketing.json](./MMMU_qwen2_vl_zero_shot_results_Marketing.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Materials.json](./MMMU_qwen2_vl_zero_shot_results_Materials.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Math.json](./MMMU_qwen2_vl_zero_shot_results_Math.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Mechanical_Engineering.json](./MMMU_qwen2_vl_zero_shot_results_Mechanical_Engineering.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Music.json](./MMMU_qwen2_vl_zero_shot_results_Music.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Pharmacy.json](./MMMU_qwen2_vl_zero_shot_results_Pharmacy.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Physics.json](./MMMU_qwen2_vl_zero_shot_results_Physics.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Psychology.json](./MMMU_qwen2_vl_zero_shot_results_Psychology.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Public_Health.json](./MMMU_qwen2_vl_zero_shot_results_Public_Health.json)：数据/配置（JSON）
+- [MMMU_qwen2_vl_zero_shot_results_Sociology.json](./MMMU_qwen2_vl_zero_shot_results_Sociology.json)：数据/配置（JSON）
+- [MODULE_DOC.md](./MODULE_DOC.md)：**模块名称**: MMMU
+- [Music_commonsense.json](./Music_commonsense.json)：数据/配置（JSON）
+- [Pharmacy_commonsense.json](./Pharmacy_commonsense.json)：数据/配置（JSON）
+- [Physics_commonsense.json](./Physics_commonsense.json)：数据/配置（JSON）
+- [Psychology_commonsense.json](./Psychology_commonsense.json)：数据/配置（JSON）
+- [Public_Health_commonsense.json](./Public_Health_commonsense.json)：数据/配置（JSON）
+- [Sociology_commonsense.json](./Sociology_commonsense.json)：数据/配置（JSON）

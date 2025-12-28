@@ -1,0 +1,65 @@
+# 项目推断依赖清单（供 pip 安装）
+# 注意：下面列出的某些包（如 torch / torch-geometric / faiss）需要根据您的 CUDA 版本/平台选择对应的二进制包，建议按注释中的说明安装。
+
+# 深度学习与图网络
+torch
+torchvision
+# PyTorch Geometric 系列通常需要与 torch 匹配的二进制包（参考 https://pytorch-geometric.readthedocs.io/en/latest/notes/installation.html）
+torch-geometric
+
+# 基础科学计算与数据处理
+numpy
+scipy
+pandas
+networkx
+h5py
+
+# 图像处理与 I/O
+Pillow
+opencv-python
+
+# 检索 / 向量索引 / 文件系统
+faiss-cpu
+autofaiss
+clip-retrieval
+clip @ git+https://github.com/openai/CLIP.git
+img2dataset
+fsspec
+pyarrow
+
+# Web / 服务
+flask
+Flask-RESTful
+Flask-Cors
+requests
+
+# HuggingFace datasets（Inference_Demo.ipynb / ScienceQA 等）
+datasets
+
+# 其他常用工具
+tqdm
+prometheus-client
+wandb
+fire
+transformers==4.45.2
+tokenizers==0.20.3
+
+# Trainer 依赖（transformers>=4.3x 使用 Trainer 需要）
+accelerate>=0.26.0
+
+# 项目中出现的第三方库（若找不到可用包，请检查项目文档或替换为相应实现）
+rsmlkit
+
+# 可选 / 平台相关：如果需要 GPU 支持，请替换 'faiss-cpu' 为 'faiss-gpu'（并确保 CUDA 匹配）
+
+# 安装建议（示例，PowerShell）：
+# 1) 安装合适的 PyTorch（请根据 CUDA 版本到 https://pytorch.org 获取命令）
+#    pip install torch torchvision --index-url https://download.pytorch.org/whl/cu118
+# 2) 安装 PyG（示例，按官方文档）
+#    pip install torch-scatter -f https://data.pyg.org/whl/torch-<TORCH_VERSION>+cu118.html
+#    pip install torch-sparse -f https://data.pyg.org/whl/torch-<TORCH_VERSION>+cu118.html
+#    pip install torch-cluster -f https://data.pyg.org/whl/torch-<TORCH_VERSION>+cu118.html
+#    pip install torch-spline-conv -f https://data.pyg.org/whl/torch-<TORCH_VERSION>+cu118.html
+#    pip install torch-geometric
+# 3) 安装 faiss（CPU 版示例）
+#    pip install faiss-cpu

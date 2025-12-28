@@ -1,0 +1,18 @@
+{
+  "dataset": "TextVQA",
+  "split": "val",
+  "source_json": "TextVQA/TextVQA_Val.json",
+  "images_dir": "data/textvqa/images/val",
+  "records_total": 5000,
+  "records_kept_with_images": 4272,
+  "records_dropped_missing_image": 728,
+  "unique_images_present": 2708,
+  "filtered_annotations": "data/textvqa/annotations/TextVQA_val_with_images.json",
+  "missing_jsonl": "data/textvqa/missing_val.jsonl",
+  "missing_image_ids": "data/textvqa/missing_val_image_ids.txt",
+  "failures_jsonl": "data/textvqa/failed_val.jsonl",
+  "notes": [
+    "TextVQA image URLs can permanently expire (HTTP 404/410).",
+    "This finalization makes the dataset usable by dropping samples without local images."
+  ]
+}

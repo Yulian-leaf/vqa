@@ -1,0 +1,10 @@
+{
+  "dataset": "derek-thomas/ScienceQA",
+  "out_dir": "data/scienceqa",
+  "splits": [
+    "train"
+  ],
+  "exported_total": 6218,
+  "grade": null,
+  "require_image": true
+}

@@ -1,0 +1,8 @@
+{
+  "input_json": "TextVQA/TextVQA_Val.json",
+  "split": "val",
+  "images_dir": "data/textvqa/images/val",
+  "downloaded_ok": 4272,
+  "downloaded_fail": 728,
+  "failures_jsonl": "data/textvqa/failed_val.jsonl"
+}

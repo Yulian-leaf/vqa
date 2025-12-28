@@ -1,0 +1,29 @@
+{
+  "question_token_to_idx": {
+    "<NULL>": 0,
+    "<START>": 1,
+    "<END>": 2,
+    "<UNK>": 3,
+    "what": 4,
+    "is": 5,
+    "the": 6,
+    "color": 7,
+    "shape": 8
+  },
+  "program_token_to_idx": {
+    "<NULL>": 0,
+    "<START>": 1,
+    "<END>": 2,
+    "<UNK>": 3,
+    "scene": 4,
+    "query_color": 5,
+    "query_shape": 6
+  },
+  "answer_token_to_idx": {
+    "yes": 0,
+    "no": 1,
+    "red": 2,
+    "blue": 3,
+    "error": 4
+  }
+}
